@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-950 text-mist-100 antialiased;
+  }
+  ::selection {
+    @apply bg-accent-700/60 text-white;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .mono-label {
+    @apply font-mono text-[11px] tracking-[0.18em] uppercase;
+  }
+  .focusable {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400/80 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950;
+  }
+}
+
+/* subtle blueprint grid backdrop */
+.grid-texture {
+  background-image: linear-gradient(rgba(139, 149, 165, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 149, 165, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* blinking terminal cursor */
+.cursor-blink {
+  animation: blink 1.1s steps(2, start) infinite;
+}
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* reduced motion: disable cursor blink */
+@media (prefers-reduced-motion: reduce) {
+  .cursor-blink {
+    animation: none;
+  }
+}

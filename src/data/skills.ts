@@ -1,0 +1,50 @@
+export const skillGroups = [
+  {
+    label: 'Security',
+    handle: 'security',
+    items: [
+      'Ethical Hacking',
+      'Reconnaissance',
+      'Enumeration',
+      'Vulnerability Assessment',
+      'Web Security',
+      'Threat Hunting',
+      'SOC Monitoring',
+      'MITRE ATT&CK',
+    ],
+  },
+  {
+    label: 'Security Tools',
+    handle: 'tooling',
+    items: [
+      'Kali Linux',
+      'Nmap',
+      'Burp Suite',
+      'Metasploit',
+      'Wireshark',
+      'Splunk / SPL',
+      'TheHarvester',
+      'Recon-ng',
+    ],
+  },
+  {
+    label: 'Development',
+    handle: 'dev',
+    items: [
+      'Python',
+      'JavaScript',
+      'Node.js',
+      'Express',
+      'SQLite',
+      'Docker',
+      'Git',
+      'GitHub',
+      'Linux',
+    ],
+  },
+  {
+    label: 'Networking',
+    handle: 'network',
+    items: ['TCP/IP', 'DNS', 'PCAP Analysis'],
+  },
+] as const;
